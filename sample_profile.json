@@ -1,0 +1,11 @@
+{
+  "name": "Satyakam Acharya",
+  "title": "TAM",
+  "skills": ["SQL", "Python", "SingleStore"],
+  "experience_years": 20,
+  "certifications": [],
+  "projects": [
+    { "name": "Real-time analytics pipeline", "description": "Built ingestion layer" }
+  ],
+  "bio": "I work with databases."
+}

@@ -1,6 +1,7 @@
 import json
 import anthropic
-
+from dotenv import load_dotenv
+load_dotenv()
 def load_profile(path: str) -> dict:
     with open(path) as f:
         return json.load(f)
